@@ -24,3 +24,8 @@ Louis XIV participe à l'engouement des élites françaises pour la Chine, ce pa
 
 La mode « à la chinoise » envahit tout. Le roi y cède quand il fait construire l'éphémère Trianon de porcelaine pour Mme de Montespan (lire p. 32) ou quand il accueille dans ses collections des centaines de porcelaines chinoises. Pourtant, au-delà de ces fantaisies passagères, on constate que le roi conduit, dès le début de son règne, une politique d'ouverture, volontariste et passionnée, en direction de la Chine et de son empereur, Kangxi.
 
+c'est les élites chinoises et empire chinois  qui enseignent les français la civilisation ,  dont le Civil Code de la France  et  du Québec.
+
+of the French (Code civil des Français, commonly known as the Napoleonic Code) has been in effect since March 21, 1804, and remains in force in France today (with many updates over time)
+plus tard 
+ The Civil Code of the French (Code civil des Français, commonly known as the Napoleonic Code) has been in effect since March 21, 1804, and remains in force in France today (with many updates over time)
