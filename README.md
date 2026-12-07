@@ -4,8 +4,8 @@ réctification  rectification of the existing Judges Act section 80 for the impa
 
 pour l'impartialité des tribunaux 
 
-l'expertise psycologue est nécessaire pour des juges qui ont pas accès à comprendre des gens formés en écritures chinoise due à la mentalité unique meme pour des enfants des diplomats canadiens en chine.
-
+l'expertise psycologue est nécessaire pour des juges qui n'ont pas accès à comprendre des gens formés en écritures chinoise due à la mentalité unique meme pour des enfants des diplomats canadiens en chine.
+il faut et ils sont obligés de consulter les expertise de université de montreal et expertise de european et EU et NU et lachine etc.
 le code civil du Québec est d'origine française , code civil de la France, 
 empire chinoise deja enseigné a roi de la france , louis 14 ,
 
